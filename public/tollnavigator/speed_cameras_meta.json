@@ -1,13 +1,13 @@
 {
-  "version": "2026-11-14",
-  "generated": "2026-11-14T08:59:21.949546+00:00",
+  "version": "2026-11-21",
+  "generated": "2026-11-21T09:50:45.056653+00:00",
   "source": "OpenStreetMap contributors, ODbL",
-  "count": 2771,
-  "count_fixed": 1965,
+  "count": 2774,
+  "count_fixed": 1968,
   "count_average": 806,
   "average_pairs": 403,
-  "previous_count": 2770,
-  "previous_fixed": 1964,
+  "previous_count": 2771,
+  "previous_fixed": 1965,
   "previous_average": 806,
   "previous_average_pairs": 403,
   "missing_fixed_vs_previous_after_merge": 0,
@@ -20,6 +20,6 @@
   "merge_preserved_opp_pairs": 0,
   "merge_missing_fixed_from_fresh": 24,
   "merge_missing_opp_pairs_from_fresh": 0,
-  "sha256": "7223ce146d77c48c60d665676b4bc75d4243c686c787adc7ddc403d34e5c3212",
-  "meta_generated": "2026-11-14T08:59:22.005735+00:00"
+  "sha256": "5ca79e419557c3cc5c0e6b3b0254512a4c485a7ff2a57db43485391bc802dfd4",
+  "meta_generated": "2026-11-21T09:50:45.136844+00:00"
 }
