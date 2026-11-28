@@ -2,20 +2,20 @@
   "merge_enabled": true,
   "max_missing_opp_pairs": 1,
   "max_missing_fixed_cameras": 3,
-  "fresh_count": 2750,
-  "fresh_fixed": 1944,
-  "fresh_average": 806,
-  "previous_count": 2771,
-  "previous_fixed": 1965,
+  "fresh_count": 2757,
+  "fresh_fixed": 1943,
+  "fresh_average": 814,
+  "previous_count": 2774,
+  "previous_fixed": 1968,
   "previous_average": 806,
-  "missing_fixed_from_fresh": 24,
+  "missing_fixed_from_fresh": 25,
   "missing_opp_pairs_from_fresh": 0,
   "too_many_missing_fixed_warning": true,
   "too_many_missing_opp_warning": false,
   "warnings": [
-    "zniknęło dużo fotoradarów stacjonarnych ze świeżego OSM: 24 > 3; zostaną zachowane ze starej bazy; przykłady: ['sc_12285358790', 'sc_12285402822', 'sc_12978450541', 'sc_13158628092', 'sc_13158668855', 'sc_13235378124', 'sc_13337226497', 'sc_13953673090', 'sc_13983576120', 'sc_1406377515']"
+    "zniknęło dużo fotoradarów stacjonarnych ze świeżego OSM: 25 > 3; zostaną zachowane ze starej bazy; przykłady: ['sc_12285358790', 'sc_12285402822', 'sc_12978450541', 'sc_13158628092', 'sc_13158668855', 'sc_13235378124', 'sc_13337226497', 'sc_13953673090', 'sc_13983576120', 'sc_1406377515']"
   ],
-  "preserved_fixed": 24,
+  "preserved_fixed": 25,
   "preserved_opp_pairs": 0,
   "preserved_fixed_ids": [
     "sc_12285358790",
@@ -41,13 +41,14 @@
     "sc_4124127513",
     "sc_4281051357",
     "sc_7907092723",
-    "sc_7958953563"
+    "sc_7958953563",
+    "sc_8564835550"
   ],
   "preserved_opp_pair_ids": [],
   "manual_removed_ids": [],
   "manual_removed_opp_pair_ids": [],
-  "result_count": 2774,
+  "result_count": 2782,
   "result_fixed": 1968,
-  "result_average": 806,
-  "result_opp_pairs": 403
+  "result_average": 814,
+  "result_opp_pairs": 407
 }
