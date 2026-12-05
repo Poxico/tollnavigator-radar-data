@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T10:28:19.509728+00:00",
-  "average_relations_total": 435,
-  "average_relations_ok": 407,
+  "generated": "2026-12-05T10:43:18.408782+00:00",
+  "average_relations_total": 431,
+  "average_relations_ok": 403,
   "average_relations_skipped": 28,
   "fixed_duplicates_removed": 209,
   "removed_fixed_duplicates": [
@@ -1430,18 +1430,6 @@
       "length_m": 995.2
     },
     {
-      "relation_id": 6698963,
-      "status": "ok",
-      "method": "explicit_from_to",
-      "length_m": 2199.1
-    },
-    {
-      "relation_id": 6698964,
-      "status": "ok",
-      "method": "explicit_from_to",
-      "length_m": 2199.1
-    },
-    {
       "relation_id": 6698981,
       "status": "ok",
       "method": "explicit_from_to",
@@ -1488,18 +1476,6 @@
       "status": "ok",
       "method": "explicit_from_to",
       "length_m": 3875.1
-    },
-    {
-      "relation_id": 6699080,
-      "status": "ok",
-      "method": "explicit_from_to",
-      "length_m": 4288.7
-    },
-    {
-      "relation_id": 6699081,
-      "status": "ok",
-      "method": "explicit_from_to",
-      "length_m": 4319.3
     },
     {
       "relation_id": 6699086,
@@ -3802,13 +3778,13 @@
       "relation_id": 20775574,
       "status": "ok",
       "method": "explicit_from_to",
-      "length_m": 3205.9
+      "length_m": 3164.1
     },
     {
       "relation_id": 20775915,
       "status": "ok",
       "method": "explicit_from_to",
-      "length_m": 9284.3
+      "length_m": 9205.1
     },
     {
       "relation_id": 20775916,
